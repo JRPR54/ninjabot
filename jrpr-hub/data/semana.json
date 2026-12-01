@@ -1,0 +1,78 @@
+{
+  "semana": "Semana de ejemplo (edita este texto en data/semana.json)",
+  "zonaHoraria": "Hora del Este (ET)",
+  "esEjemplo": true,
+  "nota": "Calendario ilustrativo de ejemplo. Edita data/semana.json para publicar la programación real de cada semana.",
+  "eventos": [
+    {
+      "dia": "Lunes",
+      "hora": "08:30 ET",
+      "titulo": "Lectura de contexto semanal y mapa de eventos macro",
+      "plataforma": "Discord",
+      "tipo": "En vivo",
+      "descripcion": "Revisión educativa de los datos económicos de la semana y cómo preparar el plan de riesgo antes de operar.",
+      "url": "https://discord.com/",
+      "ejemplo": true
+    },
+    {
+      "dia": "Martes",
+      "hora": "18:00 ET",
+      "titulo": "Finanzas personales: fondo de emergencia vs. capital de riesgo",
+      "plataforma": "YouTube",
+      "tipo": "Video",
+      "descripcion": "Cómo separar tus finanzas personales del dinero destinado a aprender en los mercados.",
+      "url": "https://www.youtube.com/@JRPR_54",
+      "ejemplo": true
+    },
+    {
+      "dia": "Miércoles",
+      "hora": "19:30 ET",
+      "titulo": "Sesión de revisión de journal y errores comunes de ejecución",
+      "plataforma": "Discord",
+      "tipo": "Taller",
+      "descripcion": "Analizamos cómo clasificar operaciones A, B y C y detectar fugas emocionales sin enfocarse solo en el resultado.",
+      "url": "https://discord.com/",
+      "ejemplo": true
+    },
+    {
+      "dia": "Jueves",
+      "hora": "12:00 ET",
+      "titulo": "Cápsula rápida: 3 preguntas antes de definir tu riesgo máximo",
+      "plataforma": "Instagram",
+      "tipo": "Reel",
+      "descripcion": "Checklist práctico en formato corto para fortalecer el criterio propio antes de la sesión.",
+      "url": "https://www.instagram.com/jrpr_54/",
+      "ejemplo": true
+    },
+    {
+      "dia": "Viernes",
+      "hora": "16:30 ET",
+      "titulo": "Cierre semanal educativo y preguntas de la comunidad",
+      "plataforma": "TikTok",
+      "tipo": "Resumen",
+      "descripcion": "Repaso de las lecciones clave de la semana en mercados y respuestas a dudas enviadas por la comunidad.",
+      "url": "https://www.tiktok.com/@jrpr_54",
+      "ejemplo": true
+    },
+    {
+      "dia": "Sábado",
+      "hora": "Libre",
+      "titulo": "Tarea semanal: exporta tu Journal y revisa tu peor fuga",
+      "plataforma": "JRPR Hub",
+      "tipo": "Práctica",
+      "descripcion": "Dedica unos minutos a revisar tus anotaciones de la semana en el Journal de JRPR Hub.",
+      "url": "journal.html",
+      "ejemplo": true
+    },
+    {
+      "dia": "Domingo",
+      "hora": "Descanso",
+      "titulo": "Desconexión y preparación mental para la nueva semana",
+      "plataforma": "Comunidad",
+      "tipo": "Hábito",
+      "descripcion": "Sin sesiones programadas. Descansar también forma parte del manejo de riesgo.",
+      "url": "",
+      "ejemplo": true
+    }
+  ]
+}

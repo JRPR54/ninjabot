@@ -1,0 +1,20 @@
+{
+  "nota": "Edita aquí los enlaces oficiales de JRPR. Se actualizan automáticamente en todas las páginas.",
+  "discord": {
+    "url": "https://discord.com/",
+    "etiqueta": "Únete al Discord de JRPR",
+    "pendienteConfigurar": true
+  },
+  "instagram": {
+    "url": "https://www.instagram.com/jrpr_54/",
+    "usuario": "@jrpr_54"
+  },
+  "youtube": {
+    "url": "https://www.youtube.com/@JRPR_54",
+    "usuario": "@JRPR_54"
+  },
+  "tiktok": {
+    "url": "https://www.tiktok.com/@jrpr_54",
+    "usuario": "@jrpr_54"
+  }
+}
