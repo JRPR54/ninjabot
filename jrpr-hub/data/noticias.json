@@ -1,0 +1,67 @@
+{
+  "actualizado": "Plantilla de ejemplo (edita en data/noticias.json)",
+  "esEjemplo": true,
+  "nota": "Tarjetas ilustrativas de ejemplo. Edita data/noticias.json para publicar noticias reales con sus fuentes.",
+  "noticias": [
+    {
+      "id": "alerta-ejemplo-1",
+      "categoria": "Alertas",
+      "fecha": "Ejemplo",
+      "titulo": "Recordatorio educativo: días de alta volatilidad macroeconómica",
+      "resumen": "Cuando se publican datos de inflación o decisiones de tasas, los spreads pueden ampliarse rápido. Revisa tu tamaño de posición y tus reglas de gestión de riesgo antes de la publicación.",
+      "fuenteNombre": "Investor.gov — Volatilidad del mercado",
+      "fuenteUrl": "https://www.investor.gov/introduction-investing/investing-basics/glossary/volatility",
+      "ejemplo": true
+    },
+    {
+      "id": "calendario-ejemplo-1",
+      "categoria": "Calendario",
+      "fecha": "Ejemplo",
+      "titulo": "Calendario oficial de publicaciones del Índice de Precios al Consumidor (IPC)",
+      "resumen": "Consulta directamente las fechas oficiales de publicación de inflación en Estados Unidos para planificar tus sesiones de estudio sin sorpresas.",
+      "fuenteNombre": "Bureau of Labor Statistics (BLS)",
+      "fuenteUrl": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "ejemplo": true
+    },
+    {
+      "id": "calendario-ejemplo-2",
+      "categoria": "Calendario",
+      "fecha": "Ejemplo",
+      "titulo": "Calendario de reuniones de política monetaria del FOMC",
+      "resumen": "Fechas oficiales de las reuniones de la Reserva Federal. Referencia clave para entender cómo se forman las expectativas sobre tasas de interés.",
+      "fuenteNombre": "Federal Reserve — FOMC Calendar",
+      "fuenteUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "ejemplo": true
+    },
+    {
+      "id": "mercado-ejemplo-1",
+      "categoria": "Mercado",
+      "fecha": "Ejemplo",
+      "titulo": "Guía educativa: cómo leer los fundamentos del riesgo y la diversificación",
+      "resumen": "Material de referencia pública sobre gestión de riesgo, liquidez y conceptos base de mercados financieros para construir criterio propio.",
+      "fuenteNombre": "Investor.gov (SEC)",
+      "fuenteUrl": "https://www.investor.gov/introduction-investing",
+      "ejemplo": true
+    },
+    {
+      "id": "jrpr-ejemplo-1",
+      "categoria": "JRPR",
+      "fecha": "Ejemplo",
+      "titulo": "Nace JRPR Hub: tu punto de encuentro con el calendario, journal y noticias",
+      "resumen": "Reunimos en un solo lugar el calendario semanal de JRPR, un journal de trading privado guardado en tu propio dispositivo y resúmenes educativos con fuentes verificables.",
+      "fuenteNombre": "YouTube @JRPR_54",
+      "fuenteUrl": "https://www.youtube.com/@JRPR_54",
+      "ejemplo": true
+    },
+    {
+      "id": "jrpr-ejemplo-2",
+      "categoria": "JRPR",
+      "fecha": "Ejemplo",
+      "titulo": "Nuevas cápsulas semanales de finanzas personales y disciplina en redes",
+      "resumen": "Seguimos compartiendo contenido educativo diario sobre hábitos financieros, manejo de riesgo y psicología aplicada al proceso de estudio.",
+      "fuenteNombre": "Instagram @jrpr_54",
+      "fuenteUrl": "https://www.instagram.com/jrpr_54/",
+      "ejemplo": true
+    }
+  ]
+}
